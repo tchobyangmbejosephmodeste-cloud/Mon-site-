@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joseph Modeste · Informaticien</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Joseph<em>.</em></a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-eyebrow">
+    <span class="dot-live"></span>Disponible pour des projets &amp; collaborations
+  </div>
+  <h1 class="hero-title">
+    Tchobyang-Mbe<br/>
+    <em>Joseph Modeste</em>
+  </h1>
+  <p class="hero-desc">
+    Étudiant en Informatique &mdash; Licence 3<br/>
+    Université de Ngaoundéré · Cameroun · 23 ans
+  </p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn-main">Voir mes projets <i class="fas fa-arrow-right"></i></a>
+    <a href="#contact" class="btn-ghost">Me contacter</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- ===== À PROPOS ===== -->
+<section id="about">
+  <div class="section-tag"><span>01</span> À propos</div>
+  <div class="about-grid">
+    <div class="about-card">
+      <div class="portrait">
+        <div class="portrait-mono">JM</div>
+      </div>
+      <div class="info-pills">
+        <div class="pill"><i class="fas fa-map-marker-alt"></i> Ngaoundéré, CMR</div>
+        <div class="pill"><i class="fas fa-graduation-cap"></i> Licence 3</div>
+        <div class="pill"><i class="fas fa-birthday-cake"></i> 23 ans</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <h2>Bâtir des solutions,<br/><em>ligne par ligne.</em></h2>
+      <p>Je m'appelle <strong>Tchobyang-Mbe Joseph Modeste</strong>, étudiant en troisième année de Licence en Informatique à l'<strong>Université de Ngaoundéré</strong>.</p>
+      <p>Passionné par le développement web et la conception de systèmes d'information, j'aime transformer des idées complexes en applications simples et utiles pour mon environnement.</p>
+      <p>Mon approche : comprendre le besoin, concevoir avec rigueur, coder avec méthode.</p>
+      <div class="tech-grid">
+        <div class="tech-cell"><i class="fab fa-html5"></i><span>HTML/CSS</span></div>
+        <div class="tech-cell"><i class="fab fa-php"></i><span>PHP</span></div>
+        <div class="tech-cell"><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div class="tech-cell"><i class="fas fa-database"></i><span>MySQL</span></div>
+        <div class="tech-cell"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="tech-cell"><i class="fab fa-java"></i><span>Java</span></div>
+        <div class="tech-cell"><i class="fab fa-git-alt"></i><span>Git</span></div>
+        <div class="tech-cell"><i class="fab fa-linux"></i><span>Linux</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJETS ===== -->
+<section id="projects" class="bg-warm">
+  <div class="section-tag"><span>02</span> Projets</div>
+  <div class="section-intro">
+    <h2>Travaux académiques<br/>&amp; <em>personnels</em></h2>
+    <p>Des solutions concrètes nées des cours et de la curiosité.</p>
+  </div>
+  <div class="projects-list">
+
+    <article class="proj-row">
+      <div class="proj-index">01</div>
+      <div class="proj-info">
+        <h3>Système de Gestion Scolaire</h3>
+        <p>Application web PHP/MySQL pour gérer étudiants, inscriptions et notes dans un établissement universitaire.</p>
+        <div class="proj-chips"><span>PHP</span><span>MySQL</span><span>HTML/CSS</span></div>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square proj-icon"></i>
+    </article>
+
+    <article class="proj-row">
+      <div class="proj-index">02</div>
+      <div class="proj-info">
+        <h3>Plateforme E-Commerce Locale</h3>
+        <p>Marketplace pour les commerçants de Ngaoundéré avec gestion de produits, panier et tableau de bord vendeur.</p>
+        <div class="proj-chips"><span>PHP</span><span>JavaScript</span><span>MySQL</span></div>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square proj-icon"></i>
+    </article>
+
+    <article class="proj-row">
+      <div class="proj-index">03</div>
+      <div class="proj-info">
+        <h3>Dashboard Analytique</h3>
+        <p>Tableau de bord interactif pour la visualisation de données statistiques, avec graphiques dynamiques en temps réel.</p>
+        <div class="proj-chips"><span>Python</span><span>Chart.js</span><span>HTML/CSS</span></div>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square proj-icon"></i>
+    </article>
+
+    <article class="proj-row highlight">
+      <div class="proj-index">04</div>
+      <div class="proj-info">
+        <h3>Ce Portfolio Personnel <span class="badge-featured">Ce site</span></h3>
+        <p>Site web personnel avec base de données MySQL intégrée. Design épuré, formulaire de contact et administration.</p>
+        <div class="proj-chips"><span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span></div>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square proj-icon"></i>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section id="blog">
+  <div class="section-tag"><span>03</span> Blog</div>
+  <div class="section-intro">
+    <h2>Réflexions &amp;<br/><em>apprentissages</em></h2>
+    <p>Notes sur la tech, l'université et le code.</p>
+  </div>
+  <div class="blog-grid">
+
+    <article class="blog-card">
+      <div class="blog-top">
+        <span class="blog-cat">Développement Web</span>
+        <span class="blog-date">Mars 2024</span>
+      </div>
+      <h3>Pourquoi tout étudiant en info devrait maîtriser PHP</h3>
+      <p>PHP reste l'un des langages les plus déployés sur le web. Retour sur mon apprentissage et pourquoi il reste pertinent en 2024.</p>
+      <a href="#" class="blog-link">Lire <i class="fas fa-arrow-right"></i></a>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-top">
+        <span class="blog-cat">Bases de données</span>
+        <span class="blog-date">Fév. 2024</span>
+      </div>
+      <h3>MySQL vs SQLite : lequel choisir pour un projet académique ?</h3>
+      <p>Comparaison pratique de deux SGBD. Avantages, inconvénients et cas d'usage selon la taille du projet.</p>
+      <a href="#" class="blog-link">Lire <i class="fas fa-arrow-right"></i></a>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-top">
+        <span class="blog-cat">Vie Universitaire</span>
+        <span class="blog-date">Jan. 2024</span>
+      </div>
+      <h3>Étudier l'informatique à Ngaoundéré : défis et opportunités</h3>
+      <p>Mon parcours à l'UNgdé, les ressources disponibles et comment tirer le meilleur parti de sa formation.</p>
+      <a href="#" class="blog-link">Lire <i class="fas fa-arrow-right"></i></a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="bg-warm">
+  <div class="section-tag"><span>04</span> Contact</div>
+  <div class="contact-layout">
+    <div class="contact-left">
+      <h2>Travaillons<br/><em>ensemble.</em></h2>
+      <p>Tu as un projet, une question ou envie d'échanger ? Mon inbox est ouvert.</p>
+      <div class="contact-details">
+        <div class="c-line"><i class="fas fa-map-marker-alt"></i><span>Ngaoundéré, Cameroun</span></div>
+        <div class="c-line"><i class="fas fa-envelope"></i><span>joseph.tchobyang@etudiant.univ-ngaoundere.cm</span></div>
+        <div class="c-line"><i class="fas fa-university"></i><span>Université de Ngaoundéré · L3 Informatique</span></div>
+      </div>
+      <div class="socials">
+        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="contact-right">
+      <form action="contact.php" method="POST" class="contact-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required/>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="sujet">Sujet</label>
+          <input type="text" id="sujet" name="sujet" placeholder="De quoi s'agit-il ?" required/>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+        </div>
+        <button type="submit" class="btn-send">
+          Envoyer <i class="fas fa-paper-plane"></i>
+        </button>
+        <?php if(isset($_GET['msg'])): ?>
+          <div class="form-notice <?= $_GET['msg'] === 'ok' ? 'ok' : 'err' ?>">
+            <?= $_GET['msg'] === 'ok'
+              ? '<i class="fas fa-check-circle"></i> Message envoyé avec succès !'
+              : '<i class="fas fa-exclamation-circle"></i> Une erreur s\'est produite. Réessayez.'; ?>
+          </div>
+        <?php endif; ?>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="f-left">
+      <span class="footer-logo">Joseph<em>.</em></span>
+      <p>Étudiant en Informatique · Université de Ngaoundéré</p>
+    </div>
+    <div class="f-right">
+      <p>© <span id="year"></span> Tchobyang-Mbe Joseph Modeste</p>
+      <p>HTML · CSS · PHP · MySQL</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

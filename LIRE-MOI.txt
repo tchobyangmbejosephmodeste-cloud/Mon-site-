@@ -1,0 +1,59 @@
+# Portfolio — Tchobyang-Mbe Joseph Modeste
+## Université de Ngaoundéré · Licence 3 Informatique
+
+---
+
+## Fichiers inclus
+
+| Fichier       | Rôle |
+|---------------|------|
+| index.php     | Page principale (CSS + JS intégrés — tout-en-un) |
+| contact.php   | Traitement du formulaire de contact |
+| db.php        | Configuration de la connexion MySQL |
+| admin.php     | Panneau d'administration |
+| database.sql  | Script SQL à importer une seule fois |
+
+---
+
+## Installation avec XAMPP (Windows)
+
+1. Télécharger XAMPP → https://www.apachefriends.org/
+2. Démarrer Apache et MySQL dans le panneau XAMPP
+3. Copier ce dossier dans : C:\xampp\htdocs\portfolio\
+4. Ouvrir http://localhost/phpmyadmin
+5. Créer une base de données nommée : portfolio_joseph
+6. Cliquer sur l'onglet SQL, coller le contenu de database.sql, cliquer Exécuter
+7. Ouvrir le site : http://localhost/portfolio/index.php
+
+---
+
+## Configuration de la base de données
+
+Ouvrir db.php et modifier si nécessaire :
+
+  DB_HOST = 'localhost'
+  DB_NAME = 'portfolio_joseph'
+  DB_USER = 'root'          (votre utilisateur MySQL)
+  DB_PASS = ''              (vide par défaut sur XAMPP)
+
+---
+
+## Page d'administration
+
+URL : http://localhost/portfolio/admin.php
+Mot de passe : joseph2024
+
+IMPORTANT : changer le mot de passe dans admin.php avant de mettre le site en ligne.
+Ligne à modifier : define('ADMIN_PWD', 'joseph2024');
+
+---
+
+## Personnalisation
+
+- Couleurs : modifier les variables CSS dans index.php (section :root { })
+- Infos personnelles : modifier directement dans index.php
+- Projets : les ajouter via phpMyAdmin dans la table "projets"
+
+---
+
+(c) 2024 Tchobyang-Mbe Joseph Modeste — Université de Ngaoundéré
